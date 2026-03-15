@@ -1,0 +1,17 @@
+INSERT INTO question (question_title, option1, option2, option3, option4, right_answer, difficultylevel, category) VALUES
+('What is the default value of a boolean variable in Java?', 'true', 'false', '0', 'null', 'false', 'Easy', 'Java'),
+('Which keyword is used to inherit a class in Java?', 'implements', 'extends', 'inherits', 'using', 'extends', 'Easy', 'Java'),
+('What is the size of an int variable in Java?', '16 bit', '32 bit', '64 bit', '8 bit', '32 bit', 'Medium', 'Java'),
+('Which collection class allows unique elements only?', 'ArrayList', 'LinkedList', 'HashSet', 'Vector', 'HashSet', 'Medium', 'Java'),
+('Which of these is not a feature of Python?', 'Interpreted', 'Object-Oriented', 'Compiled', 'Dynamic Typing', 'Compiled', 'Easy', 'Python'),
+('How do you start a comment in Python?', '//', '/*', '#', '!', '#', 'Easy', 'Python'),
+('Which data type is immutable in Python?', 'List', 'Set', 'Dictionary', 'Tuple', 'Tuple', 'Medium', 'Python'),
+('What is the output of 2**3 in Python?', '6', '8', '9', '5', '8', 'Easy', 'Python'),
+('Which annotation is used to mark a class as a Spring Boot application?', '@SpringBoot', '@SpringBootApplication', '@EnableConfig', '@AutoConfig', '@SpringBootApplication', 'Easy', 'Spring Boot'),
+('What is the default port of a Spring Boot application?', '8080', '9090', '443', '3306', '8080', 'Easy', 'Spring Boot'),
+('Which annotation is used to map a HTTP GET request?', '@PostMapping', '@PutMapping', '@GetMapping', '@RequestMapping', '@GetMapping', 'Easy', 'Spring Boot'),
+('How do you define a dependency in Spring Boot?', 'pom.xml', 'build.gradle', 'Both A and B', 'settings.xml', 'Both A and B', 'Easy', 'Spring Boot'),
+('Which interface in Spring Data JPA is used for basic CRUD operations?', 'JpaRepository', 'CrudRepository', 'PagingAndSortingRepository', 'All of the above', 'All of the above', 'Medium', 'Java'),
+('What is the use of @RestController?', 'Combines @Controller and @ResponseBody', 'Marks a class as a View', 'Handles HTML only', 'None', 'Combines @Controller and @ResponseBody', 'Medium', 'Spring Boot'),
+('In Python, which function is used to get the length of a list?', 'length()', 'size()', 'len()', 'count()', 'len()', 'Easy', 'Python'),
+('What does JVM stand for?', 'Java Visual Machine', 'Java Virtual Machine', 'Java Variable Machine', 'Java Verified Machine', 'Java Virtual Machine', 'Easy', 'Java');
